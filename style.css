@@ -301,3 +301,40 @@ outline:none;
   cursor: pointer;
 }
 #msg { color: var(--muted); font-size: 0.9rem; }
+.theme-btn {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background: none;
+  border: 0;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+.hero { position: relative; }
+body.dark {
+  --bg: #1f1a27;
+  --ink: #f1ebf7;
+  --muted: #b8aec4;
+  --line: #3a3144;
+  background: var(--bg);
+  color: var(--ink);
+}
+body.dark .hero { background: #2a2233; }
+body.dark .book h3, body.dark .section-title { color: var(--ink); }
+body.dark .search, body.dark .modal-box, body.dark .user-chip { background: #2a2233; color: var(--ink); 
+}
+.hero {
+  text-align: right;
+  padding: 2.5rem 1.5rem 2rem;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+.hero h1 {
+  font-size: clamp(2.8rem, 8vw, 4rem);
+  margin: 0;
+}
+.hero p {
+  margin: 0.5rem 0 0;
+  max-width: 28rem;
+  margin-right: 0;
+}
