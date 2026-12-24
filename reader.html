@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>صفحتي | خفريا</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <h1>صفحتي</h1>
+    <p><a href="index.html">← العودة إلى الروايات</a></p>
+  </header>
+
+  <main class="reader-page">
+    <section class="reader-card">
+      <div class="avatar big" id="readerAvatar">؟</div>
+      <h2 id="readerName">القارئ</h2>
+      <label class="nick-label">الاسم المستعار
+        <input type="text" id="nickInput" placeholder="اكتبي اسمكِ المستعار" maxlength="30">
+      </label>
+      <button id="saveNick" class="modal-btn">حفظ الاسم</button>
+      <p id="nickMsg" class="muted"></p>
+    </section>
+
+    <section class="reader-lists">
+      <h3>مشترياتي</h3>
+      <ul id="listBought" class="rlist"></ul>
+
+      <h3>المفضلة</h3>
+      <ul id="listFav" class="rlist"></ul>
+
+      <h3>سأشتريها لاحقاً</h3>
+      <ul id="listLater" class="rlist"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>جميع الحقوق محفوظة © خفريا</p>
+  </footer>
+
+  <script src="reader.js"></script>
+</body>
+</html>

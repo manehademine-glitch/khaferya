@@ -347,3 +347,13 @@ body.dark .search, body.dark .modal-box, body.dark .user-chip { background: #2a2
 .bank { width: 28px; height: 28px; border-radius: 50%; color: #fff; display: grid; place-items: center; font-weight: 700; }
 .pay-box label { display: grid; gap: 0.3rem; font-size: 0.9rem; }
 .pay-box input { padding: 0.5rem 0.8rem; border: 1px solid var(--line); border-radius: 10px; font: inherit; }
+.reader-page { max-width: 700px; margin: 0 auto; padding: 1.5rem; display: grid; gap: 1.5rem; }
+.reader-card { background: #fff; border-radius: 18px; padding: 1.5rem; text-align: center; display: grid; gap: 0.7rem; box-shadow: 0 10px 25px rgba(90,60,110,0.12); }
+.avatar.big { width: 72px; height: 72px; font-size: 2rem; margin: 0 auto; }
+.nick-label { display: grid; gap: 0.3rem; text-align: right; font-size: 0.9rem; }
+.nick-label input { padding: 0.6rem 0.9rem; border: 1px solid var(--line); border-radius: 999px; font: inherit; }
+.reader-lists h3 { color: var(--accent-dark); margin: 1rem 0 0.4rem; }
+.rlist { list-style: none; padding: 0; display: grid; gap: 0.4rem; }
+.rlist li { background: #fff; padding: 0.6rem 1rem; border-radius: 12px; }
+.rlist a { color: var(--ink); text-decoration: none; }
+.muted { color: var(--muted); font-size: 0.9rem; }
