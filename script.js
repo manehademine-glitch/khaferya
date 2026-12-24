@@ -1,4 +1,4 @@
-const novels = [
+window.novels = [
   {
     id: "novel-1",
     title: "قرار",
@@ -79,4 +79,5 @@ novels.forEach(n => {
 
   const img = article.querySelector("img");
   img.addEventListener("error", () => article.querySelector(".cover").classList.add("no-img"));
+window.novels = novels;
 });
